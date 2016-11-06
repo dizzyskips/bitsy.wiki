@@ -1,12 +1,12 @@
 ## Welcome to the bitsy wiki!
 
 ### Why make another WordPress starter theme?
-My reasons are that I'd like to:
+Truthfully, it's because I want to:
 * Learn
 * Practice
-* Have a very low-footprint starter theme.
+* Have a screaming, small starter theme.
 
-### I like CodeKit. Do I have to use Grunt?
+### I like CodeKit. Do I _have_ to use Grunt?
 
 Absolutely not. I like automation task runners based on node.js, like Grunt and Gulp because they make it really easy to work as a distributed team.
 
@@ -24,7 +24,8 @@ This project is a moving target and like underscores or Sage, it shouldn't be us
 * Feedback and suggestions
 * Pull requests
 
-Whose code did you _borrow_ for this project?
+### Whose code did you _borrow_ for this project?
 
-[_s](http://underscores.me/) ([Underscores](http://underscores.me/)) provides a base template file organization.
-[Skel](https://github.com/ajlkn/skel) is a skeleton framework for building responsive sites and web apps.
+* [_s](http://underscores.me/) ([Underscores](http://underscores.me/)) provides a base template file organization.
+* [Skel](https://github.com/ajlkn/skel) is a skeleton framework for building responsive sites and web apps.
+* [Bootstrap](http://getbootstrap.com/) helped with tab markup, js, and inspiration.
